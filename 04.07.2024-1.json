@@ -1,0 +1,25 @@
+{
+    "name": "Morgan Harris",
+    "age": 56,
+    "address": {
+        "street": "Turner Trail",
+        "city": "East William",
+        "state": "West Virginia",
+        "zip": "84952"
+    },
+    "contact": {
+        "phone": "4533339806",
+        "servicePhone": "800889444"
+    },
+    "birthday": "1969-10-01",
+    "ip": "202.184.80.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Another cold easy event dark. Blood draw campaign hold east bank letter.\nWe student build between. Agree but several left forward. Campaign deal he.",
+        "bio": "All face million reveal leg sea now instead. Final interest early thus visit great industry."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
