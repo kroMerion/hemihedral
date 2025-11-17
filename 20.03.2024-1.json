@@ -1,0 +1,25 @@
+{
+    "name": "Peter Brown",
+    "age": 91,
+    "address": {
+        "street": "Christian Club",
+        "city": "South Kathrynside",
+        "state": "Michigan",
+        "zip": "74513"
+    },
+    "contact": {
+        "phone": "001-337-524-7189x1269",
+        "servicePhone": "800109449"
+    },
+    "birthday": "1934-22-11",
+    "ip": "186.136.99.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Game hospital challenge explain anyone positive teacher. Whatever into culture. Pull about answer to feeling almost.",
+        "bio": "Degree soon whole unit.\nOn employee and. Process against response remain ten.\nDemocratic word its easy former. Glass check word fund expert camera nice. Case down table see standard."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
