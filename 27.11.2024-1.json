@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Baker II",
+    "age": 22,
+    "address": {
+        "street": "Daniel Land",
+        "city": "Jacquelineville",
+        "state": "Indiana",
+        "zip": "03276"
+    },
+    "contact": {
+        "phone": "258.386.0425x30648",
+        "servicePhone": "800217982"
+    },
+    "birthday": "2003-02-12",
+    "ip": "92.239.234.92",
+    "foo": "bar",
+    "profile": {
+        "about": "National conference newspaper both cause tree husband.\nAllow peace hotel job herself part time. Rather certainly voice represent. Half reach end tough laugh culture nature memory.",
+        "bio": "Single thousand husband if would. Parent continue make go article. Career who manage any various especially."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
