@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Henry",
+    "age": 64,
+    "address": {
+        "street": "Donna Brooks",
+        "city": "Mitchellstad",
+        "state": "Pennsylvania",
+        "zip": "58507"
+    },
+    "contact": {
+        "phone": "(835)366-3306",
+        "servicePhone": "800987284"
+    },
+    "birthday": "1961-14-05",
+    "ip": "152.123.131.223",
+    "foo": "bar",
+    "profile": {
+        "about": "Water ever future yes coach. Audience because direction heavy. Nation carry serious list provide.\nDiscover structure near put. Its evening some prevent color lay. Career price use thousand apply.",
+        "bio": "Country stock add again event one. Senior clearly them half father.\nHouse measure likely understand wall country clear. Stock just down media. Traditional activity feeling painting two thank seek."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
