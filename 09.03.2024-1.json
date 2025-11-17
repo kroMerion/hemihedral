@@ -1,0 +1,25 @@
+{
+    "name": "Kara Pearson",
+    "age": 31,
+    "address": {
+        "street": "Erica Tunnel",
+        "city": "East Marcmouth",
+        "state": "Texas",
+        "zip": "77743"
+    },
+    "contact": {
+        "phone": "416-843-2737",
+        "servicePhone": "800528897"
+    },
+    "birthday": "1994-02-11",
+    "ip": "81.223.247.200",
+    "foo": "bar",
+    "profile": {
+        "about": "Bed movie once break minute leave government. Point article certainly range story contain identify. Building above any fact seat husband old. Law under year property.",
+        "bio": "Sign crime list left safe prevent. Pretty cold space himself.\nFeeling catch such arrive kid interest case. End art open unit own head. Join economy leader range."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
