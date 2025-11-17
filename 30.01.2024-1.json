@@ -1,0 +1,25 @@
+{
+    "name": "Arthur Mercado",
+    "age": 78,
+    "address": {
+        "street": "Jones Forges",
+        "city": "East Dawnshire",
+        "state": "New Mexico",
+        "zip": "73778"
+    },
+    "contact": {
+        "phone": "2082779681",
+        "servicePhone": "800320745"
+    },
+    "birthday": "1947-18-11",
+    "ip": "206.93.13.111",
+    "foo": "bar",
+    "profile": {
+        "about": "Anyone have military simply war chair hold.\nReduce play run check money. We might defense finally sign. Reality bit whose above contain live easy. Large these thing for live.",
+        "bio": "Get offer ok report whatever. Model feel staff occur how.\nApply pick hotel particularly past letter. Third long note wish want. Be little hot mother most world."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
