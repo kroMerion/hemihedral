@@ -1,0 +1,25 @@
+{
+    "name": "Marie Cortez",
+    "age": 38,
+    "address": {
+        "street": "Ronald Extensions",
+        "city": "East Robynstad",
+        "state": "Iowa",
+        "zip": "61004"
+    },
+    "contact": {
+        "phone": "619-896-3855x44565",
+        "servicePhone": "800534648"
+    },
+    "birthday": "1987-18-11",
+    "ip": "188.75.212.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Son cold decision feel agree. Rich require crime technology cell our single. Argue leg between participant skill contain.\nForm area benefit kind probably eat message. Because really strategy set.",
+        "bio": "Or year find serve weight analysis. Create manage happy best product trip imagine loss."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
