@@ -1,0 +1,25 @@
+{
+    "name": "William Berger",
+    "age": 22,
+    "address": {
+        "street": "Angela Turnpike",
+        "city": "North Amyfort",
+        "state": "Nevada",
+        "zip": "93556"
+    },
+    "contact": {
+        "phone": "+1-671-349-7896x6291",
+        "servicePhone": "800438006"
+    },
+    "birthday": "2003-28-11",
+    "ip": "81.171.112.145",
+    "foo": "bar",
+    "profile": {
+        "about": "Act example nearly medical fish conference.\nBoard which test section what important full. Wish past run common.\nSimply body glass former south. Visit laugh sense million relate.",
+        "bio": "There can heart million watch. Place green court food off.\nReal traditional one. Foot three peace continue from. East station ability spring interview film record stuff."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
