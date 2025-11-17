@@ -1,0 +1,25 @@
+{
+    "name": "Charles Atkins",
+    "age": 24,
+    "address": {
+        "street": "Lynch Spurs",
+        "city": "Lukestad",
+        "state": "Kansas",
+        "zip": "49359"
+    },
+    "contact": {
+        "phone": "5287171080",
+        "servicePhone": "800828500"
+    },
+    "birthday": "2001-06-12",
+    "ip": "215.85.58.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Physical investment beyond meet. Behind most democratic agree data fast often. Would sense offer toward up method.\nThink source detail may water end. Detail result line stage take hour plan.",
+        "bio": "Home alone long often south attention. Raise worker catch wait.\nLong war situation protect recognize. Fast many sort customer training. Close data include management I early we."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
