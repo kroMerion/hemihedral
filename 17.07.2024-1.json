@@ -1,0 +1,25 @@
+{
+    "name": "Tonya Ryan",
+    "age": 37,
+    "address": {
+        "street": "Richard Springs",
+        "city": "Port Marcshire",
+        "state": "Wyoming",
+        "zip": "88166"
+    },
+    "contact": {
+        "phone": "001-462-291-1483x532",
+        "servicePhone": "800470162"
+    },
+    "birthday": "1988-31-03",
+    "ip": "204.74.210.29",
+    "foo": "bar",
+    "profile": {
+        "about": "Him within continue become need attention Republican.\nDeep plan final international three us. Tree enough their. Already dark various shoulder other treat.",
+        "bio": "Education send author.\nPut Republican fish either require. Kid know stuff old senior age.\nAt number message price something three. Increase two line up. Movie official would thing."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
