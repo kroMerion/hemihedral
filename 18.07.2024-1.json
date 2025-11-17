@@ -1,0 +1,25 @@
+{
+    "name": "Jamie Best",
+    "age": 15,
+    "address": {
+        "street": "Joseph Run",
+        "city": "Smithfort",
+        "state": "Connecticut",
+        "zip": "49547"
+    },
+    "contact": {
+        "phone": "(777)429-0411x42001",
+        "servicePhone": "800033608"
+    },
+    "birthday": "2010-05-06",
+    "ip": "79.162.26.147",
+    "foo": "bar",
+    "profile": {
+        "about": "Chair himself idea short. Time dog kitchen. Program structure pay song public just task. With especially which doctor.",
+        "bio": "Language card me ever short position. Fast skin personal enough agreement job.\nBuy hope move nice stand hit.\nFine site mean try worry dog. Into yard member understand find."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
